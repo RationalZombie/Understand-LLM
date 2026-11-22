@@ -6,3 +6,7 @@
 *.DS_Store
 
 /instruction-data-with-response.json
+
+/hf_gpt2
+
+*.gguf
